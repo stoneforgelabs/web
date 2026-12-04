@@ -1,0 +1,21 @@
+{
+  "_note": "Kdy se který klip dostal do větve (UTC) — scripts/make_clips.py podle toho drží klipy návrhů, které čekají na schválení.",
+  "files": {
+    "crossfire-switches-late-16x9-1920x1080.mp4": "2026-11-24T01:17:21Z",
+    "crossfire-switches-late-16x9-1920x1080.sheet.png": "2026-11-24T01:17:21Z",
+    "crossfire-switches-late-steam-card-9x16-1080x1920.mp4": "2026-11-24T01:17:21Z",
+    "crossfire-switches-late-steam-card-9x16-1080x1920.sheet.png": "2026-11-24T01:17:21Z",
+    "late-wave-16x9-1920x1080.mp4": "2026-11-16T00:15:45Z",
+    "late-wave-16x9-1920x1080.sheet.png": "2026-11-16T00:15:45Z",
+    "late-wave-left-9x16-1080x1920.mp4": "2026-12-04T14:04:54Z",
+    "late-wave-left-9x16-1080x1920.sheet.png": "2026-12-04T14:04:54Z",
+    "late-wave-relay-w10-9x16-1080x1920.mp4": "2026-11-20T14:06:24Z",
+    "late-wave-relay-w10-9x16-1080x1920.sheet.png": "2026-11-20T14:06:24Z",
+    "late-wave-relay-w8-16x9-1920x1080.mp4": "2026-11-09T00:16:31Z",
+    "late-wave-relay-w8-16x9-1920x1080.sheet.png": "2026-11-09T00:16:31Z",
+    "late-wave-relay-w9-16x9-1920x1080.mp4": "2026-12-04T14:23:22Z",
+    "late-wave-relay-w9-16x9-1920x1080.sheet.png": "2026-12-04T14:23:22Z",
+    "late-wave-relay-w9-9x16-1080x1920.mp4": "2026-12-04T14:04:54Z",
+    "late-wave-relay-w9-9x16-1080x1920.sheet.png": "2026-12-04T14:04:54Z"
+  }
+}
