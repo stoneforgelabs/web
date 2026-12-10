@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "game": "eclipse-works",
+  "version": "0.1.0",
+  "engine": "a08de66e6e0ae454",
+  "pck": "0.1.0/game.pck",
+  "splash": "0.1.0/splash.png",
+  "sizes": {
+    "wasm": 39514754,
+    "pck": 9473740
+  },
+  "config": {
+    "args": [],
+    "canvasResizePolicy": 2,
+    "experimentalVK": false,
+    "focusCanvas": true,
+    "emscriptenPoolSize": 8,
+    "godotPoolSize": 4
+  },
+  "previous": null,
+  "source": {
+    "repo": "stoneforgelabs/eclipse-works",
+    "sha": "4934857c4cb0794fb614da35208e9c08659275d3",
+    "ref": "demo-v0.1.0"
+  },
+  "deployed_at": "2026-12-10T19:03:40+00:00"
+}
