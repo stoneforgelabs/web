@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "game": "eclipse-works",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "engine": "a08de66e6e0ae454",
-  "pck": "0.1.1/game.pck",
-  "splash": "0.1.1/splash.png",
+  "pck": "0.1.2/game.pck",
+  "splash": "0.1.2/splash.png",
   "sizes": {
     "wasm": 39514754,
     "pck": 9907948
@@ -18,13 +18,13 @@
     "godotPoolSize": 4
   },
   "previous": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "engine": "a08de66e6e0ae454"
   },
   "source": {
     "repo": "stoneforgelabs/eclipse-works",
-    "sha": "3711d4552fba63543656f0829070963673b6950d",
-    "ref": "demo-v0.1.1"
+    "sha": "e0308f591e2cc3e8ffa28cbf5effd678dfdfe96d",
+    "ref": "demo-v0.1.2"
   },
-  "deployed_at": "2026-12-11T09:31:06+00:00"
+  "deployed_at": "2026-12-11T16:37:34+00:00"
 }
