@@ -1,0 +1,23 @@
+{
+  "_note": "Kdy se který klip dostal do větve (UTC) — scripts/make_clips.py podle toho drží klipy návrhů, které čekají na schválení.",
+  "files": {
+    "crossfire-switches-late-16x9-1920x1080.mp4": "2026-11-24T01:17:21Z",
+    "crossfire-switches-late-16x9-1920x1080.sheet.png": "2026-11-24T01:17:21Z",
+    "crossfire-switches-late-steam-card-9x16-1080x1920.mp4": "2026-11-24T01:17:21Z",
+    "crossfire-switches-late-steam-card-9x16-1080x1920.sheet.png": "2026-11-24T01:17:21Z",
+    "crossfire-switches-w6-reflector-9x16-1080x1920.mp4": "2026-12-11T14:07:19Z",
+    "crossfire-switches-w6-reflector-9x16-1080x1920.sheet.png": "2026-12-11T14:07:19Z",
+    "ew-reel1-spaghetti-factory-9x16-1080x1920.mp4": "2026-12-08T15:15:00Z",
+    "ew-reel2-tow-asteroid-9x16-1080x1920.mp4": "2026-12-08T15:15:00Z",
+    "ew-reel3-crashing-market-9x16-1080x1920.mp4": "2026-12-08T15:15:00Z",
+    "ew-short1-game-intro-9x16-1080x1920.mp4": "2026-12-08T15:15:00Z",
+    "ew-short2-power-struggle-9x16-1080x1920.mp4": "2026-12-08T15:15:00Z",
+    "ew-short3-new-colony-9x16-1080x1920.mp4": "2026-12-08T15:15:00Z",
+    "late-wave-relay-w10-9x16-1080x1920.mp4": "2026-11-20T14:06:24Z",
+    "late-wave-relay-w10-9x16-1080x1920.sheet.png": "2026-11-20T14:06:24Z",
+    "late-wave-relay-w9-16x9-1920x1080.mp4": "2026-12-11T14:07:19Z",
+    "late-wave-relay-w9-16x9-1920x1080.sheet.png": "2026-12-11T14:07:19Z",
+    "late-wave-relay-w9-9x16-1080x1920.mp4": "2026-12-11T14:07:19Z",
+    "late-wave-relay-w9-9x16-1080x1920.sheet.png": "2026-12-11T14:07:19Z"
+  }
+}
