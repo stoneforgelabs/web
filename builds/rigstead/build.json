@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "game": "rigstead",
+  "version": "0.1.0",
+  "engine": "9224abaf77351305",
+  "pck": "0.1.0/game.pck",
+  "splash": "0.1.0/splash.png",
+  "sizes": {
+    "wasm": 32012415,
+    "pck": 41023608
+  },
+  "config": {
+    "args": [],
+    "canvasResizePolicy": 2,
+    "experimentalVK": false,
+    "focusCanvas": true,
+    "emscriptenPoolSize": 8,
+    "godotPoolSize": 4
+  },
+  "previous": null,
+  "source": {
+    "repo": "stoneforgelabs/rigstead",
+    "sha": "2b2a7eed6445954094cee91a094f25d530cb23cc",
+    "ref": "demo-v0.1.0"
+  },
+  "deployed_at": "2026-12-13T13:57:38+00:00"
+}
