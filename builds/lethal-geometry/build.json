@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "game": "mirror-defense",
+  "game": "lethal-geometry",
   "version": "0.6.0",
   "engine": "a08de66e6e0ae454",
   "pck": "0.6.0/game.pck",
@@ -19,7 +19,7 @@
   },
   "previous": null,
   "source": {
-    "repo": "stoneforgelabs/mirror-defense",
+    "repo": "stoneforgelabs/lethal-geometry",
     "sha": "db9de326004d2abdf14ba6110413bfe19390ee13",
     "ref": "demo-v0.6.0"
   },
