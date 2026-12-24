@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "game": "rigstead",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "engine": "9224abaf77351305",
-  "pck": "0.1.1/game.pck",
-  "splash": "0.1.1/splash.png",
+  "pck": "0.1.2/game.pck",
+  "splash": "0.1.2/splash.png",
   "sizes": {
     "wasm": 32012415,
-    "pck": 41067424
+    "pck": 44051648
   },
   "config": {
     "args": [],
@@ -18,13 +18,13 @@
     "godotPoolSize": 4
   },
   "previous": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "engine": "9224abaf77351305"
   },
   "source": {
     "repo": "stoneforgelabs/rigstead",
-    "sha": "c325ed24c33ea6a406751797fcf1f68c73db1e90",
-    "ref": "demo-v0.1.1"
+    "sha": "3dc604c5f944bb6db3d7633cc2a79b97578e3f58",
+    "ref": "demo-v0.1.2"
   },
-  "deployed_at": "2026-12-15T06:45:46+00:00"
+  "deployed_at": "2026-12-24T09:58:28+00:00"
 }
